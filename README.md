@@ -75,3 +75,61 @@ By documenting these design decisions:
 - The UI maintains a professional and polished appearance.  
 - Accessibility and readability are improved.  
 - Scaling the project with reusable design tokens becomes easier.  
+
+
+
+## Project Roles and Responsibilities
+
+### Roles and Key Contributions
+
+- **Project Manager**  
+  Oversees the project timeline, coordinates the team, and ensures deliverables are met.  
+  *Contribution:* Keeps the project organized and ensures deadlines are achieved.  
+
+- **Frontend Developers**  
+  Implement UI components, integrate designs, and ensure mobile responsiveness.  
+  *Contribution:* Deliver a seamless and responsive user experience.  
+
+- **Backend Developers**  
+  Build APIs, manage the database, and implement business logic.  
+  *Contribution:* Provide the application’s core functionality and data management.  
+
+- **Designers**  
+  Create mockups, maintain the design system, and ensure user-friendly experiences.  
+  *Contribution:* Deliver intuitive and visually appealing interfaces.  
+
+- **QA/Testers**  
+  Write test cases, perform unit and integration testing, and report bugs.  
+  *Contribution:* Ensure quality, stability, and reliability of the application.  
+
+- **DevOps Engineers**  
+  Manage deployment, CI/CD pipelines, and server infrastructure.  
+  *Contribution:* Ensure smooth delivery, scalability, and system performance.  
+
+- **Product Owner**  
+  Define requirements, prioritize features, and represent stakeholder interests.  
+  *Contribution:* Aligns the project with business goals and user needs.  
+
+- **Scrum Master**  
+  Facilitate agile processes, remove blockers, and organize sprint meetings.  
+  *Contribution:* Keeps the team productive and aligned with agile principles.  
+
+
+## UI Component Patterns
+
+To ensure consistency and reusability across the application, the following UI components are planned:
+
+### Navbar
+- Contains the logo, search bar, and user navigation options.  
+- Includes a responsive menu for mobile devices.  
+- Provides quick access to key sections of the platform.  
+
+### Property Card
+- Displays property image, price, location, and rating.  
+- Includes a favorite (wishlist) button.  
+- Designed with a responsive grid layout for various screen sizes.  
+
+### Footer
+- Contains site links, company information, and social media links.  
+- Displays copyright information.  
+- Maintains a consistent look across all pages.  
