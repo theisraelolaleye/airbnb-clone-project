@@ -1,27 +1,22 @@
 # AirBnB Clone Project
 
 ## Overview
-This project is a clone of the AirBnB web application.  
-It aims to recreate the core functionalities of AirBnB including user authentication, property listings, bookings, and reviews.
+This project is a full-stack clone of the popular accommodation booking platform AirBnB.  
+The goal is to build a functional web application that allows users to browse property listings, view detailed property information, and complete bookings.
 
-## Goals
-- Build a scalable and responsive web application.
-- Implement core AirBnB features such as:
-  - User registration and login
-  - Hosting and booking listings
-  - Search and filter functionality
-  - Reviews and ratings
-- Gain hands-on experience with full-stack development.
+## Project Goals
+- Build a responsive and user-friendly UI/UX.
+- Implement backend APIs to handle bookings, user authentication, and property management.
+- Design and manage a relational database for storing property and booking details.
+- Deploy the application for public access.
 
 ## Tech Stack
-- **Frontend:** HTML, CSS, JavaScript (React.js)
+- **Frontend:** HTML, CSS, JavaScript (React)
+- **Backend:** Node.js or Python (Flask/Django)
+- **Database:** MySQL / PostgreSQL
+- **Design Tools:** Figma
 - **Version Control:** Git & GitHub
-- **Design Tools:** Figma for UI/UX design
 
-## Getting Started
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/theisraelolaleye/airbnb-clone-project.git
+---
 
-
-
+👨‍💻 *This project is part of the AirBnB Clone learning exercise.*
